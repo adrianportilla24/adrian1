@@ -1,0 +1,31 @@
+INVITACIÓN DIGITAL — PRIMERA COMUNIÓN DE SALOMÉ
+
+Esta versión NO necesita carpeta assets. El fondo floral está en la misma carpeta que index.html y styles.css.
+
+ARCHIVOS PRINCIPALES:
+- index.html
+- styles.css
+- script.js
+- fondo-floral-comunion.webp
+- Primera Comunión entre Flores y Fe-Photoroom.png
+- salome.ics
+
+PARA SUBIR A GITHUB:
+1. Descomprime este ZIP.
+2. Abre la carpeta invitacion_salome.
+3. Sube TODOS los archivos que están dentro directamente a la raíz de tu repositorio (no subas solo index.html).
+4. Comprueba que index.html, styles.css y fondo-floral-comunion.webp estén al mismo nivel.
+5. Haz Commit changes y espera a que GitHub Pages publique.
+
+IMPORTANTE:
+No crees una carpeta llamada assets. Ya no se utiliza.
+El nombre del fondo debe conservarse exactamente como:
+fondo-floral-comunion.webp
+
+
+NUEVAS FUNCIONES: MÚSICA Y GOOGLE CALENDAR
+- Se añadió un botón flotante para activar/pausar una melodía instrumental original generada en el navegador (campanitas y tonos suaves). No necesita archivos MP3 ni carpetas adicionales.
+- La música comienza al tocar el sobre para abrir la invitación. Los navegadores bloquean el sonido automático antes de la primera interacción; después, el botón flotante permite pausar o reanudar.
+- El botón “Añadir a Google Calendar” abre Google Calendar con el evento de Salomé, el 12 de diciembre de 2026 a las 5:00 p. m., en Casa Campestre San Fernando.
+- La duración precargada en Google Calendar es de una hora y se puede modificar antes de guardar.
+- Se mantienen las rutas del fondo desde la raíz del proyecto.

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff3f6">
+  <meta name="description" content="Acompáñanos a celebrar la Primera Comunión de Salomé.">
+  <title>Primera Comunión de Salomé</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Parisienne&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=9">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false" aria-label="Activar música de fondo">
+    <span class="music-icon" aria-hidden="true">♫</span>
+    <span class="music-label">Activar música</span>
+  </button>
+  <section class="welcome" id="welcome">
+    <div class="welcome-flower flower-a">✿</div><div class="welcome-flower flower-b">❀</div>
+    <p class="eyebrow">Tienes una invitación especial</p>
+    <h1>Primera <span>Comunión</span></h1>
+    <div class="welcome-name">Salomé</div>
+    <button class="envelope" id="openInvite" aria-label="Toca el sobre para abrir la invitación">
+      <span class="paper"><small>Con cariño</small><b>♡</b></span><span class="flap"></span><span class="front"></span><span class="seal">S</span>
+    </button>
+    <p class="tap">Toca el sobre para abrirlo</p>
+    <div class="ornament">✧　♡　✧</div>
+  </section>
+
+  <main class="page hidden" id="page">
+    <header class="mini-header"><span>❀</span> Un día lleno de fe y amor <span>❀</span></header>
+    <section class="intro section">
+      <p class="eyebrow">Con gran alegría queremos invitarte a compartir</p>
+      <h2>La Primera <span>Comunión</span> de</h2>
+      <div class="script-name">Salomé</div>
+      <div class="heart-line">♡</div>
+      <p class="intro-copy">Un momento muy especial en mi vida, en el que recibo por primera vez a Jesús en mi corazón. Acompáñame a celebrar este día tan importante.</p>
+      <figure class="card-art">
+       <img src="Primera Comunión entre Flores y Fe-Photoroom.png" alt="Muñequita de Salomé">
+      </figure>
+    </section>
+
+    <section class="event section">
+      <p class="eyebrow">Celebremos juntos</p><h2>Detalles de la <span>celebración</span></h2>
+      <div class="date-panel"><small>12</small><strong>de Diciembre </strong><small> de 2026</small></div>
+      <article class="event-block">
+        <div class="event-symbol">✝</div><div><p class="event-kicker">Eucaristia:</p><h3>Primera Comunión</h3><p class="event-time">5:00 p. m.</p><p class="venue">Casa Campestre San Fernando</p><a class="text-link" href=" https://maps.google.com/?q=1.206807,-77.217613" target="_blank" rel="noopener" aria-label="Abrir la ubicación de Casa Campestre San Fernando en Google Maps">📍 Abrir ubicación en Google Maps <span class="link-arrow" aria-hidden="true">↗</span></a></div>
+      </article>
+      <div class="thin-heart">♡</div>
+      <article class="event-block">
+        <div class="event-symbol">♡</div><div><p class="event-kicker"></p><h3>Recepción</h3><p class="venue">Casa Campestre San Fernando</p><a class="text-link" href=" https://maps.google.com/?q=1.206807,-77.217613" target="_blank" rel="noopener" aria-label="Abrir la ubicación de Casa Campestre San Fernando en Google Maps">📍 Abrir ubicación en Google Maps <span class="link-arrow" aria-hidden="true">↗</span></a></div>
+      </article>
+    </section>
+
+    <section class="family section">
+      <p class="eyebrow">Con amor y gratitud</p><h2>Quienes me <span>acompañan</span></h2>
+      <div class="family-panel">
+        <div class="family-flower">❀</div><p class="family-label">Mis padres</p>
+        <div class="family-names">
+          <span class="person-name"> Jorge Ricardo Ortega</span>
+          <span class="person-name">Dayana Alexandra Igua</span>
+        </div>
+        <div class="heart-line">♡</div>
+        <p class="family-label">&Mis padrinos</p>
+        <div class="family-names">
+          <span class="person-name">Juan Mario Igua</span>
+          <span class="person-name">María Eugenia Jurado</span>
+        </div>
+      </div>
+      <p class="family-note">Será una alegría compartir este momento tan especial contigo.</p>
+    </section>
+
+    <section class="rsvp section" id="confirmar">
+      <p class="eyebrow">Tu compañía hará este día inolvidable</p><h2>Confirma tu <span>asistencia</span></h2>
+      <p class="muted">Nos encantará saber si puedes acompañarnos.</p>
+      <form id="rsvpForm">
+        <label for="guestName">Tu nombre y apellido</label><input id="guestName" type="text" placeholder="Ej. Ana Gómez" maxlength="80" required>
+        <label>¿Vas a acompañarnos?</label>
+        <div class="choices"><label class="choice"><input type="radio" name="attendance" value="Sí, asistiré" checked><span>♡ Sí, voy</span></label><label class="choice"><input type="radio" name="attendance" value="No podré asistir"><span>No puedo ir</span></label></div>
+        <label for="guestCount">¿Cuántas personas van?</label><p class="hint">Cuéntate tú también</p>
+        <div class="counter"><button type="button" id="minus" aria-label="Restar">−</button><output id="guestCount">1</output><button type="button" id="plus" aria-label="Sumar">＋</button></div>
+        <label for="message">Un mensaje (si quieres)</label><textarea id="message" rows="3" placeholder="Escribe aquí tus buenos deseos..."></textarea>
+        <button class="gold-button submit" type="submit">Enviar mi respuesta ↗</button>
+        <p class="hint center">Tu respuesta se preparará para enviarla por WhatsApp.</p>
+      </form>
+      <div class="success hidden" id="success"><b>♡</b><h3>¡Gracias por responder!</h3><p>Tu confirmación está lista para enviar.</p></div>
+    </section>
+
+    <section class="countdown-section section">
+      <p class="eyebrow">Cada vez falta menos</p><h2>¡Faltan muy <span>pocos días!</span></h2>
+      <div class="countdown"><div><strong id="days">--</strong><small>días</small></div><div><strong id="hours">--</strong><small>horas</small></div><div><strong id="minutes">--</strong><small>minutos</small></div><div><strong id="seconds">--</strong><small>segundos</small></div></div>
+      <a class="gold-button calendar" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Primera%20Comuni%C3%B3n%20de%20Salom%C3%A9&amp;dates=20261212T170000/20261212T180000&amp;details=Celebraci%C3%B3n%20de%20la%20Primera%20Comuni%C3%B3n%20de%20Salom%C3%A9.%20%C2%A1Te%20esperamos!&amp;location=Casa%20Campestre%20San%20Fernando&amp;ctz=America%2FBogota" target="_blank" rel="noopener">＋ Añadir a Google Calendar</a>
+    </section>
+
+    <section class="closing section">
+      <div class="closing-flower">✿</div><p class="eyebrow">Con fe, amor y mucha ilusión</p>
+      <div class="script-name">Salomé</div><p class="closing-line">¡Te esperamos!</p>
+    </section>
+  <script src="script.js"></script>
+</body></html>
